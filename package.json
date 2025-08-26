@@ -1,0 +1,12 @@
+{
+  "name": "mqtt-example-master",
+  "version": "1.0.0",
+  "description": "#### The Project consists of 3 parts:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
